@@ -1,0 +1,18 @@
+import java.util.Scanner;
+
+class Program2{
+	public static void main(String[] args){
+		Scanner scanner = new Scanner(System.in);
+		
+		System.out.println("Enter your first name:");
+		String fname = scanner.next();
+		System.out.println("Enter your second name:");
+		String sname = scanner.next();
+		System.out.println("Enter your age:");
+		int age = scanner.nextInt();
+
+		System.out.println("First Name: " + fname);
+		System.out.println("Last Name: " + sname);
+		System.out.println("Your age is " + age);
+	}
+}
